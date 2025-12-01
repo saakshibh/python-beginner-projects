@@ -1,0 +1,1 @@
+print("yor random password is:",password)
